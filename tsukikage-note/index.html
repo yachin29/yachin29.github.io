@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1020">
+  <meta name="description" content="世界の月相や月の出入りを眺め、月の写真や神話を楽しむ観測帖。">
+  <title>月影ノート — 世界の月を巡る観測帖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="has-hero" data-page="home" data-root="./">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="home-hero__media">
+        <img src="assets/img/hero-earthrise.webp" data-fallback="assets/img/hero-earthrise.jpg" alt="" fetchpriority="high">
+      </div>
+      <div class="container home-hero__inner">
+        <div class="home-hero__copy">
+          <p class="home-hero__eyebrow">A field journal of the Moon</p>
+          <h1 class="home-hero__title" id="home-title">月を見上げ、<br>世界をめぐる。</h1>
+          <p class="home-hero__lead">都市ごとの月の出入りと月相をたどり、月の写真にガイドを重ね、世界各地に伝わる物語に触れる。月のある景色を静かに楽しむ、あなたの観測帖です。</p>
+          <div class="home-hero__actions">
+            <a class="btn btn-primary btn-lg" href="moon-schedule/">都市別ムーンビュー <span aria-hidden="true">→</span></a>
+            <a class="btn btn-secondary btn-lg" href="overlay/">月オーバーレイツール <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="home-hero__note">月の出入りと月相は、お使いのブラウザ内で計算します。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="journey-title">
+      <div class="section-head">
+        <p class="eyebrow">Explore the Moon</p>
+        <h2 class="section-title" id="journey-title">月をめぐる、五つの入り口</h2>
+        <p class="section-lead">今夜の空から月の物語まで。気になるページを開いて、月の楽しみ方を見つけてください。</p>
+      </div>
+      <div class="grid grid--3">
+        <a class="card card--link home-path-card" href="moon-schedule/">
+          <span class="home-path-card__number">01</span><h3 class="card-title">都市別ムーンビュー</h3>
+          <p class="card-text">世界の都市を選んで、今日の月相や月の出・入りを眺めます。</p>
+          <span class="card-more">都市と日付を選ぶ <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="card card--link home-path-card" href="overlay/">
+          <span class="home-path-card__number">02</span><h3 class="card-title">月オーバーレイツール</h3>
+          <p class="card-text">月の写真に満ち欠けや地形のガイドを重ねて観察します。</p>
+          <span class="card-more">写真にガイドを重ねる <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="card card--link home-path-card" href="moon-guide/">
+          <span class="home-path-card__number">03</span><h3 class="card-title">月の図鑑・NASA画像</h3>
+          <p class="card-text">月相や海・クレーターを知り、NASAの画像を探します。</p>
+          <span class="card-more">月のことを知る <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="card card--link home-path-card" href="myths/">
+          <span class="home-path-card__number">04</span><h3 class="card-title">各国の月の神話</h3>
+          <p class="card-text">世界各地に伝わる、月にまつわる物語を訪ねます。</p>
+          <span class="card-more">物語を読む <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="card card--link home-path-card" href="live-moon/">
+          <span class="home-path-card__number">05</span><h3 class="card-title">世界中の「今の月」</h3>
+          <p class="card-text">さまざまな場所から届いた月の写真を共有します。</p>
+          <span class="card-more">月の投稿を見る <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="live-title">
+      <div class="section-head section-head--row">
+        <div>
+          <p class="eyebrow">Moon around us</p>
+          <h2 class="section-title" id="live-title">世界の「今の月」</h2>
+          <p class="section-lead">いろいろな場所から見上げた月が集まるギャラリーです。</p>
+        </div>
+        <a class="btn btn-secondary" href="live-moon/">すべて見る・投稿する <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="home-live-preview" aria-label="最新の月の投稿">
+        <div class="home-live-preview__item"><span>投稿ギャラリー準備中</span></div>
+        <div class="home-live-preview__item"><span>投稿ギャラリー準備中</span></div>
+        <div class="home-live-preview__item"><span>投稿ギャラリー準備中</span></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/core.js"></script>
+</body>
+</html>
