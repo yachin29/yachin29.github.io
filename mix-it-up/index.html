@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mix-it-upとfancyBoxを使ったギャラリーページ</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+</head>
+<body>
+
+<div class="btn-wrapper">
+  <button type="button" data-filter="all">All</button>
+  <button type="button" data-filter=".red">Red</button>
+  <button type="button" data-filter=".yt">YouTube</button>
+  <button type="button" data-filter=".blue">Blue</button>
+  <button type="button" data-sort="order:asc">昇順</button>
+  <button type="button" data-sort="order:descending">降順</button>
+</div>
+
+<div class="container">
+<div class="mix red" data-order="1">
+<a href="javascript:;" data-src="site-01/index.html" data-type="iframe" data-fancybox><img src="site-01/img/site-01.webp" alt=""></a>
+</div>
+
+<div class="mix red" data-order="3">
+<a href="https://placehold.jp/ec4b22/000000/600x400.png" data-fancybox="gallery"><img src="https://placehold.jp/ec4b22/000000/600x400.png" alt=""></a>
+</div>
+
+<div class="mix red" data-order="4">
+<a href="https://placehold.jp/ea343d/000000/600x400.png" data-fancybox="gallery"><img src="https://placehold.jp/ea343d/000000/600x400.png" alt=""></a>
+</div>
+
+<div class="mix red" data-order="2">
+<a href="https://placehold.jp/a80505/000000/600x400.png" data-fancybox="gallery"><img src="https://placehold.jp/a80505/000000/600x400.png" alt=""></a>
+</div>
+
+
+
+<div class="mix yt" data-order="8">
+<a href="https://www.youtube.com/watch?v=51iTAmW72_s" data-fancybox><img src="img/01.png" alt=""></a>
+</div>
+
+<div class="mix yt" data-order="5">
+<a href="https://www.youtube.com/watch?v=z5J-un5r6Co" data-fancybox="gallery"><img src="img/02.png" alt=""></a>
+</div>
+
+<div class="mix yt" data-order="6">
+<a href="https://placehold.jp/14c874/000000/600x400.png" data-fancybox="gallery"><img src="https://placehold.jp/14c874/000000/600x400.png" alt=""></a>
+</div>
+
+<div class="mix yt blue" data-order="7">
+<a href="https://placehold.jp/6ae2aa/000000/600x400.png" data-fancybox="gallery"><img src="https://placehold.jp/6ae2aa/000000/600x400.png" alt=""></a>
+</div>
+
+
+<div class="mix blue" data-order="9">
+<a href="https://placehold.jp/7926df/000000/600x400.png" data-fancybox="gallery"><img src="https://placehold.jp/7926df/000000/600x400.png" alt=""></a>
+</div>
+
+<div class="mix blue" data-order="11">
+<a href="https://placehold.jp/272c77/000000/600x400.png" data-fancybox="gallery"><img src="https://placehold.jp/272c77/000000/600x400.png" alt=""></a>
+</div>
+
+<div class="mix blue" data-order="12">
+<a href="https://placehold.jp/60a9e1/000000/600x400.png" data-fancybox="gallery"><img src="https://placehold.jp/60a9e1/000000/600x400.png" alt=""></a>
+</div>
+
+<div class="mix blue" data-order="10">
+<a href="https://placehold.jp/104670/000000/600x400.png" data-fancybox="gallery"><img src="https://placehold.jp/104670/000000/600x400.png" alt=""></a>
+</div>
+
+</div>
+
+
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<script src="js/mixitup.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+<script>
+const mixer = mixitup('.container');
+</script>
+
+</body>
+</html>
