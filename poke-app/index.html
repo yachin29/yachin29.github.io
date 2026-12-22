@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09111f">
+  <title>Neo PokéRank 100</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-row">
+        <a class="brand" href="./" aria-label="Neo PokéRank 100 ホーム">
+          <span class="brand-mark" aria-hidden="true"><span></span></span>
+          <span>
+            <small>POKÉDEX DATA LAB</small>
+            <strong>Neo PokéRank <em>100</em></strong>
+          </span>
+        </a>
+        <button class="icon-button refresh-button" id="refreshButton" type="button" aria-label="キャッシュを更新" title="キャッシュを更新">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.34 5.66M20 4v7h-7"/></svg>
+          <span>更新</span>
+        </button>
+      </div>
+
+      <nav class="rank-tabs" id="rankTabs" aria-label="ランキング指標">
+        <button type="button" class="rank-tab active" data-key="bst">合計種族値</button>
+        <button type="button" class="rank-tab" data-key="attack">こうげき</button>
+        <button type="button" class="rank-tab" data-key="defense">ぼうぎょ</button>
+        <button type="button" class="rank-tab" data-key="speed">すばやさ</button>
+        <button type="button" class="rank-tab" data-key="weightDesc">重い順</button>
+        <button type="button" class="rank-tab" data-key="weightAsc">軽い順</button>
+        <button type="button" class="rank-tab" data-key="height">高い順</button>
+        <button type="button" class="rank-tab" data-key="movesCount">技の多さ</button>
+      </nav>
+
+      <div class="control-row">
+        <label class="search-box" for="searchInput">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+          <input id="searchInput" type="search" placeholder="名前で検索" autocomplete="off">
+        </label>
+        <label class="select-box" for="typeSelect">
+          <span>タイプ</span>
+          <select id="typeSelect">
+            <option value="all">すべて</option>
+          </select>
+        </label>
+        <label class="select-box limit-box" for="limitSelect">
+          <span>表示</span>
+          <select id="limitSelect">
+            <option value="10">TOP 10</option>
+            <option value="30" selected>TOP 30</option>
+            <option value="100">全100件</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <div class="status-bar" aria-live="polite">
+        <p id="resultSummary">データを読み込み中…</p>
+        <p class="live-status" id="liveStatus"><span></span> ローカルデータ</p>
+      </div>
+      <div id="loadingOverlay" class="loading-overlay" hidden>
+        <div class="loader" aria-hidden="true"></div>
+        <p id="loadingText">データを同期中…</p>
+      </div>
+      <section class="ranking-list" id="rankingList" aria-label="ポケモンランキング"></section>
+      <button class="load-more" id="loadMoreButton" type="button" hidden>さらに表示</button>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="detail-dialog" id="detailDialog" aria-labelledby="detailName">
+    <div class="dialog-panel">
+      <button class="dialog-close" id="dialogClose" type="button" aria-label="閉じる">×</button>
+      <div id="detailContent"></div>
+    </div>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>
