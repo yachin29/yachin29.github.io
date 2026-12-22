@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>完了画面</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Zen+Kaku+Gothic+New&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/hamburgers.css">
+<link rel="shortcut icon" href="favicon.png">
+<link rel="apple-touch-icon" href="touch-icon.png" sizes="192x192">
+</head>
+<body>
+<header>
+<h1><a href="index.html">Felica<span>Donut&Salad</span></a></h1>
+<nav class="pc-nav">
+<ul>
+<li><a href="index.html#news">NEWS</a></li>
+<li><a href="index.html#about">ABOUT</a></li>
+<li><a href="index.html#item">ITEM</a></li>
+<li><a href="index.html#access">ACCESS</a></li>
+<li><a href="#"><img src="img/facebook-brands-solid-full.svg" alt=""></a></li>
+<li><a href="#"><img src="img/instagram-brands-solid-full.svg" alt=""></a></li>
+</ul>
+</nav>
+
+
+<button class="hamburger hamburger--emphatic" id="ham-btn">
+  <span class="hamburger-box">
+    <span class="hamburger-inner"></span>
+  </span>
+</button>
+
+</header>
+
+<nav id="sp-nav">
+<ul>
+<li><a href="index.html#news">NEWS</a></li>
+<li><a href="index.html#about">ABOUT</a></li>
+<li><a href="index.html#item">ITEM</a></li>
+<li><a href="index.html#access">ACCESS</a></li>
+<li><a href="#"><img src="img/facebook-brands-solid-full.svg" alt=""></a></li>
+<li><a href="#"><img src="img/instagram-brands-solid-full.svg" alt=""></a></li>
+</ul>
+</nav>
+
+
+
+
+<main>
+<section class="page-section" id="thanks">
+<h2 data-ja="完了">Thanks</h2>
+<p class="thanks-text">お問い合わせありがとうございました。<br>担当の者より、ご登録頂いたメールアドレスの方に<br>
+メールをお送り致しますので、今しばらくお待ち下さい。</p>
+<a href="index.html" class="button-1">トップページに戻る</a>
+
+</section>
+
+</main>
+
+<ul class="shop-list">
+<li><a href="#">Alexander</a></li>
+<li><a href="#">Amber Hour</a></li>
+<li><a href="#">アウクセシア</a></li>
+<li><a href="#">Canvas&Cork</a></li>
+<li><a href="#">Grain&Green</a></li>
+<li><a href="#">Boulangerie Patisserie</a></li>
+</ul>
+
+
+<footer>
+<p class="footer-logo">Felica Donut&Salad</p>
+<p class="copy">&copy; <span id="this-year"></span></p>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+
+<script>
+$(function(){
+
+//西暦を表示
+const today = new Date().getFullYear();
+console.log(today);
+if(today >= 2027){
+$('#this-year').text('2026 - '+today);
+}else{
+$('#this-year').text(today);
+}
+
+//ハンバーガーボタン
+$('#ham-btn').on('click',function(){
+$(this).toggleClass('is-active');
+$('#sp-nav').fadeToggle(200);
+});
+
+//#sp-nav aをクリックしたら
+$('#sp-nav a').on('click',function(){
+$('#sp-nav').fadeOut(200);
+$('#ham-btn').removeClass('is-active');
+});
+
+
+
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScriptを使ったサイト制作</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Zen+Kaku+Gothic+New&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/jquery.bxslider.css">
+<link rel="stylesheet" href="css/aos.css">
+<link rel="stylesheet" href="css/lightbox.css">
+<link rel="stylesheet" href="css/hamburgers.css">
+<link rel="shortcut icon" href="favicon.png">
+<link rel="apple-touch-icon" href="touch-icon.png" sizes="192x192">
+</head>
+<body>
+<header>
+<h1><a href="#">Felica<span>Donut&Salad</span></a></h1>
+<nav class="pc-nav">
+<ul>
+<li><a href="#news">NEWS</a></li>
+<li><a href="#about">ABOUT</a></li>
+<li><a href="#item">ITEM</a></li>
+<li><a href="#access">ACCESS</a></li>
+<li><a href="#"><img src="img/facebook-brands-solid-full.svg" alt=""></a></li>
+<li><a href="#"><img src="img/instagram-brands-solid-full.svg" alt=""></a></li>
+</ul>
+</nav>
+
+
+<button class="hamburger hamburger--emphatic" id="ham-btn">
+  <span class="hamburger-box">
+    <span class="hamburger-inner"></span>
+  </span>
+</button>
+
+</header>
+
+<nav id="sp-nav">
+<ul>
+<li><a href="#news">NEWS</a></li>
+<li><a href="#about">ABOUT</a></li>
+<li><a href="#item">ITEM</a></li>
+<li><a href="#access">ACCESS</a></li>
+<li><a href="#"><img src="img/facebook-brands-solid-full.svg" alt=""></a></li>
+<li><a href="#"><img src="img/instagram-brands-solid-full.svg" alt=""></a></li>
+</ul>
+</nav>
+
+
+<div class="main-visual">
+<ul class="bxslider">
+  <li><img src="img/main-1.webp" alt=""></li>
+  <li><img src="img/main-2.webp" alt=""></li>
+  <li><img src="img/main-3.webp" alt=""></li>
+  <li><img src="img/main-4.webp" alt=""></li>
+</ul>
+</div>
+
+<main>
+<section class="page-section" id="news">
+<h2 data-ja="お知らせ">NEWS</h2>
+
+<dl id="news-list">
+
+</dl>
+
+</section>
+
+
+<section class="page-section" id="about">
+<h2 data-ja="私達について">ABOUT</h2>
+<div class="about-wrapper">
+<h3 data-aos="fade-up">自然の恵みを味わう
+<span>おいしいご褒美</span></h3>
+<p class="lead" data-aos="fade-up" >厳選されたオーガニック素材で<br class="sp">作るフレッシュなサラダと、<br>職人の手仕事で焼き上げたドーナツ。<br>
+口にした瞬間、自然の甘みが広がります。<br>毎日の暮らしに、ちょっとした幸せを。</p>
+</div> 
+
+</section>
+
+<div class="parallax"></div>
+
+<section class="page-section" id="item">
+<h2 data-ja="商品について">ITEM</h2>
+
+<div class="item-wrapper">
+<p><a href="img/item-1.jpg" data-lightbox="item"><img src="img/item-1.jpg" alt=""></a></p>
+<p><a href="img/item-2.jpg" data-lightbox="item"><img src="img/item-2.jpg" alt=""></a></p>
+<p><a href="img/item-3.jpg" data-lightbox="item"><img src="img/item-3.jpg" alt=""></a></p>
+</div>
+
+
+</section>
+
+<section class="page-section" id="access">
+<h2 data-ja="店舗について">ACCESS</h2>
+
+<div class="access-wrapper">
+<div class="g-map">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3238.9452895591007!2d139.71174027525305!3d35.727564027428826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f9.1!3m3!1m2!1s0x60188d68f6cfe057%3A0xddd17dcd7ecaf745!2z6LGK5bO25Yy656uL5Y2X5rGg6KKL5YWs5ZyS!5e0!3m2!1sja!2sjp!4v1794899400740!5m2!1sja!2sjp" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+
+<div class="access-inner">
+<dl>
+<dt>Access</dt>
+<dd>東京都豊島区南池袋1-1-1</dd>
+<dt>Tel</dt>
+<dd><a href="tel:03-1234-5678" class="tel">03-1234-5678</a></dd>
+<dt>Mail</dt>
+<dd><a href="mailto:example@email.com">example@email.com</a></dd>
+</dl>
+<dl>
+<dt>Open</dt>
+<dd>10:00 - 19:00</dd>
+<dt>定休日</dt>
+<dd>年末年始</dd>
+<dt>駐車場</dt>
+<dd>あり(2台)</dd>
+</dl>
+</div>
+</div>
+</section>
+</main>
+
+<ul class="shop-list">
+<li><a href="#">Alexander</a></li>
+<li><a href="#">Amber Hour</a></li>
+<li><a href="#">アウクセシア</a></li>
+<li><a href="#">Canvas&Cork</a></li>
+<li><a href="#">Grain&Green</a></li>
+<li><a href="#">Boulangerie Patisserie</a></li>
+</ul>
+
+<a href="input.html" class="cta">お問い合わせはこちら</a>
+
+<footer>
+<p class="footer-logo">Felica Donut&Salad</p>
+<p class="copy">&copy; <span id="this-year"></span></p>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/jquery.bxslider.js"></script>
+<script src="js/aos.js"></script>
+<script src="js/lightbox.js"></script>
+<script>
+$(function(){
+//bxslider
+$('.bxslider').bxSlider({
+mode: 'fade',
+auto: true,//有効
+controls: false,//無効
+pager: false,
+touchEnabled: false,
+pause: 2000,
+speed: 2000,
+});
+
+
+//ajaxで外部ファイルを呼び出す
+$('#news-list').load('news.txt');
+
+//AOS関数を呼び出す
+ AOS.init();
+
+//西暦を表示
+const today = new Date().getFullYear();
+console.log(today);
+if(today >= 2027){
+$('#this-year').text('2026 - '+today);
+}else{
+$('#this-year').text(today);
+}
+
+//ハンバーガーボタン
+$('#ham-btn').on('click',function(){
+$(this).toggleClass('is-active');
+$('#sp-nav').fadeToggle(200);
+});
+
+//#sp-nav aをクリックしたら
+$('#sp-nav a').on('click',function(){
+$('#sp-nav').fadeOut(200);
+$('#ham-btn').removeClass('is-active');
+});
+
+
+
+});
+</script>
+</body>
+</html>

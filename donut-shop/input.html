@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>入力画面</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Zen+Kaku+Gothic+New&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/hamburgers.css">
+<link rel="shortcut icon" href="favicon.png">
+<link rel="apple-touch-icon" href="touch-icon.png" sizes="192x192">
+</head>
+<body>
+<header>
+<h1><a href="index.html">Felica<span>Donut&Salad</span></a></h1>
+<nav class="pc-nav">
+<ul>
+<li><a href="index.html#news">NEWS</a></li>
+<li><a href="index.html#about">ABOUT</a></li>
+<li><a href="index.html#item">ITEM</a></li>
+<li><a href="index.html#access">ACCESS</a></li>
+<li><a href="#"><img src="img/facebook-brands-solid-full.svg" alt=""></a></li>
+<li><a href="#"><img src="img/instagram-brands-solid-full.svg" alt=""></a></li>
+</ul>
+</nav>
+
+
+<button class="hamburger hamburger--emphatic" id="ham-btn">
+  <span class="hamburger-box">
+    <span class="hamburger-inner"></span>
+  </span>
+</button>
+
+</header>
+
+<nav id="sp-nav">
+<ul>
+<li><a href="index.html#news">NEWS</a></li>
+<li><a href="index.html#about">ABOUT</a></li>
+<li><a href="index.html#item">ITEM</a></li>
+<li><a href="index.html#access">ACCESS</a></li>
+<li><a href="#"><img src="img/facebook-brands-solid-full.svg" alt=""></a></li>
+<li><a href="#"><img src="img/instagram-brands-solid-full.svg" alt=""></a></li>
+</ul>
+</nav>
+
+
+
+
+<main>
+<section class="page-section" id="form">
+<h2 data-ja="お問い合わせ">Form</h2>
+
+<form action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSce2mCG0SzjND_e77IFA6IUf5UOkKLWwJWkuVziSyYpx-SDWA/formResponse" method="post" id="g-form">
+<dl>
+<dt>お名前</dt>
+
+<dd><input type="text" required name="entry.970417586" placeholder="お名前を入力して下さい" autocomplete="name" class="textbox-2"></dd>
+
+
+<dt>メールアドレス</dt>
+<dd><input type="email" required name="entry.1626244870" placeholder="メールアドレスを入力して下さい" autocomplete="email" class="textbox-2"></dd>
+
+<dt>お問い合わせ項目</dt>
+<dd>
+<fieldset class="radio-3">
+
+<label for="list-1">
+<input type="radio" id="list-1" required name="entry.1699454108" value="商品について" checked>商品について
+</label>
+
+<label for="list-2">
+<input type="radio" id="list-2" required name="entry.1699454108" value="採用について">採用について
+</label>
+
+<label for="list-3">
+<input type="radio" id="list-3" required name="entry.1699454108" value="その他">その他
+</label>
+</fieldset>
+</dd>
+
+<dt>お問い合わせ内容</dt>
+<dd><textarea required name="entry.605540050" placeholder="お問い合わせ内容を入力して下さい" class="textbox-2" rows="8"></textarea></dd>
+</dl>
+<button type="submit" class="button-1">送信</button>
+</form>
+
+</section>
+
+</main>
+
+<ul class="shop-list">
+<li><a href="#">Alexander</a></li>
+<li><a href="#">Amber Hour</a></li>
+<li><a href="#">アウクセシア</a></li>
+<li><a href="#">Canvas&Cork</a></li>
+<li><a href="#">Grain&Green</a></li>
+<li><a href="#">Boulangerie Patisserie</a></li>
+</ul>
+
+
+<footer>
+<p class="footer-logo">Felica Donut&Salad</p>
+<p class="copy">&copy; <span id="this-year"></span></p>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+
+<script>
+$(function(){
+
+//西暦を表示
+const today = new Date().getFullYear();
+console.log(today);
+if(today >= 2027){
+$('#this-year').text('2026 - '+today);
+}else{
+$('#this-year').text(today);
+}
+
+//ハンバーガーボタン
+$('#ham-btn').on('click',function(){
+$(this).toggleClass('is-active');
+$('#sp-nav').fadeToggle(200);
+});
+
+//#sp-nav aをクリックしたら
+$('#sp-nav a').on('click',function(){
+$('#sp-nav').fadeOut(200);
+$('#ham-btn').removeClass('is-active');
+});
+
+
+//ajaxでページ遷移する
+$('#g-form').submit(function (event) {
+const formData = $('#g-form').serialize();
+$.ajax({
+  url: "https://docs.google.com/forms/u/0/d/e/1FAIpQLSce2mCG0SzjND_e77IFA6IUf5UOkKLWwJWkuVziSyYpx-SDWA/formResponse",
+  data: formData,
+  type: "POST",
+  dataType: "xml",
+  statusCode: {
+    0: function(){
+      window.location.href = "thanks.html";
+      },
+    200: function(){
+     //失敗したときの処理
+      }
+    }
+  });
+//googleformへのページ遷移をキャンセル
+event.preventDefault();
+});
+
+
+
+});
+</script>
+</body>
+</html>
